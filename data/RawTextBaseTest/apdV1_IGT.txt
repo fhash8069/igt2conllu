@@ -1,0 +1,97 @@
+(1) Punjabi
+(a) Original romanization:  Kol hi aen tu, taan vi lagge mainu door.
+
+    kōl   hī    aē̃            tū̃    tā̃    vī    lagg-ē       mainū̃    dūr
+    near  EMPH  COP.NREM.2SG  2SG   then  also  seem-3SG     1SG.DAT   far
+    'You are right near, [and] still it seems far to me.'
+
+(2) Punjabi
+(a) Original romanization:  Sochan kyun main aidan, koi gall te zaroor.
+
+    sōc-ā̃          kyõ   mẽ    eddā̃       kōī    gall     tē    zarūr
+    think-CNTG.1SG  why   1SG   like.this   INDF   thing    EMPH  surely
+    'Why do I think like this? Surely there is something to it.'
+
+(3) Punjabi
+(a) Original romanization:  Zara puchh ke tu dass.
+
+    zarā   pucch-kē   tū̃   dass
+    just   ask-CVB    2SG   tell[IMP.2SG]
+    'Just ask first, then you tell (me).'
+
+(4) Punjabi
+(a) Original romanization:  Ki nahi ki ae sach mere dil nu
+
+    kī    nahī̃   kī     ē             sac    mērē            dil(M)   nū̃
+    INT   NEG     COMP   COP.NREM.3SG  truth  1SG.GEN.M.OBL   heart    DAT
+    'Is it not that this is true to my heart?'
+
+(5) Punjabi
+(a) Original romanization:  Hey raataan nu dass mainu neend kyun na aave
+
+    hē     rāt-ā̃            nū̃   dass           mainū̃   nīnd      kyõ   nā    āv-ē
+    INTJ   night(F)-OBL.PL  DAT  tell[IMP.2SG]  1SG.DAT  sleep(F)  why   NEG   come-CNTG.3SG
+    'Hey, tell the nights: why does sleep not come to me?'
+
+
+(6) Punjabi
+(a) Original romanization:  Tu theek ae ki nahi, mera chit ghabrave
+
+    tū̃   ṭhīk  aē̃            kī   nahī̃   mērā          cit(M)  ghabrā-v-ē
+    2SG   fine  COP.NREM.2SG  or   NEG     1SG.GEN.M.SG  mind    be.restless-CNTG.3SG
+    'Are you fine or not? My mind is restless.'
+
+
+(7) Punjabi
+(a) Original romanization:  Kyun enni parvah
+                            Na devi tu daga mere dil nu
+
+(7a) kyõ   enn-ī         parwāh(F)
+     why   this.much-F   care
+     'Why so much care?'
+
+(7b) nā    dēv-ī̃              tū̃   dagā(M)  mērē            dil(M)  nū̃
+     NEG   give-IMP.AOR.2SG   2SG  deceit   1SG.GEN.M.OBL   heart   DAT
+     'Don't you give deceit to my heart.' (= 'Don't deceive my heart.')
+
+(8) Punjabi
+Original romanization:  Ki kitta main gunaah
+
+    kī   kītt-ā          mẽ   gunāh(M)
+    INT  do.PFV-M.SG     1SG  sin
+    'What sin did I commit?'
+
+(9) Punjabi
+Original romanization:  Zara haal te suna
+
+    zarā   hāl(M)       tē    suṇā[IMP.2SG]
+    just   condition    EMPH  tell
+    'Just tell [me] how things are.'
+
+(10) Punjabi
+Original romanization:  Mere bhatakde dil nu
+
+    mērē              bhaṭak-d-ē             dil(M)  nū̃
+    1SG.GEN.M.SG.OBL  wander-IPFV-M.SG.OBL   heart   DAT
+    'To my wandering heart.'
+
+(11) Punjabi
+Original romanization:  Kyun ditti si panaah
+
+    kyõ   ditt-ī          sī        panāh(F)
+    why   give.PFV-F.SG    COP.REM   refuge
+    'Why did [you] give refuge?'
+
+(12) Punjabi
+Original romanization:  Kyun enni parvah
+
+    kyõ   enn-ī         parwāh(F)
+    why   this.much-F   care
+    'Why so much care?'
+
+(13) Punjabi
+Original romanization:  Na devi tu daga mere dil nu
+
+    nā    dēv-ī̃              tū̃   dagā(M)  mērē              dil(M)  nū̃
+    NEG   give-IMP.AOR.2SG   2SG  deceit   1SG.GEN.M.SG.OBL  heart   DAT
+    'Don't you give deceit to my heart.' (= 'Don't deceive my heart.')
