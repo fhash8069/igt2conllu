@@ -42,17 +42,19 @@
     'Are you fine or not? My mind is restless.'
 
 
-(7) Punjabi
-(a) Original romanization:  Kyun enni parvah
-                            Na devi tu daga mere dil nu
+(7a) Punjabi
+Original romanization:  Kyun enni parvah
 
-(7a) kyõ   enn-ī         parwāh(F)
-     why   this.much-F   care
-     'Why so much care?'
+    kyõ   enn-ī         parwāh(F)
+    why   this.much-F   care
+    'Why so much care?'
 
-(7b) nā    dēv-ī̃              tū̃   dagā(M)  mērē            dil(M)  nū̃
-     NEG   give-IMP.AOR.2SG   2SG  deceit   1SG.GEN.M.OBL   heart   DAT
-     'Don't you give deceit to my heart.' (= 'Don't deceive my heart.')
+(7b) Punjabi
+Original romanization:  Na devi tu daga mere dil nu
+
+    nā    dēv-ī̃              tū̃   dagā(M)  mērē            dil(M)  nū̃
+    NEG   give-IMP.AOR.2SG   2SG  deceit   1SG.GEN.M.OBL   heart   DAT
+    'Don't you give deceit to my heart.' (= 'Don't deceive my heart.')
 
 (8) Punjabi
 Original romanization:  Ki kitta main gunaah
