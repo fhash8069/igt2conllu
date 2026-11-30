@@ -33,11 +33,11 @@ def base_IGT_sep(rawLin):
         print(i)
         if rawLin[i][1] in s.digits:
 
-            t_sent_id = rawLin[i][:-2]
-            t_txt_rom = rawLin[i+1][:-2]
-            t_txt = rawLin[i+3][:-2]
-            t_gloss = rawLin[i+4][:-2]
-            t_translation = rawLin[i+5][:-2]
+            t_sent_id = rawLin[i].rstrip("\n")
+            t_txt_rom = rawLin[i+1].rstrip("\n")
+            t_txt = rawLin[i+3].rstrip("\n")
+            t_gloss = rawLin[i+4].rstrip("\n")
+            t_translation = rawLin[i+5].rstrip("\n")
 
             #clean 
             t_txt = t_txt.split()
