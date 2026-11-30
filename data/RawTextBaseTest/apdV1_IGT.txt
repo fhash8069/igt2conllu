@@ -33,14 +33,12 @@
     INTJ   night(F)-OBL.PL  DAT  tell[IMP.2SG]  1SG.DAT  sleep(F)  why   NEG   come-CNTG.3SG
     'Hey, tell the nights: why does sleep not come to me?'
 
-
 (6) Punjabi
 (a) Original romanization:  Tu theek ae ki nahi, mera chit ghabrave
 
     tū̃   ṭhīk  aē̃            kī   nahī̃   mērā          cit(M)  ghabrā-v-ē
     2SG   fine  COP.NREM.2SG  or   NEG     1SG.GEN.M.SG  mind    be.restless-CNTG.3SG
     'Are you fine or not? My mind is restless.'
-
 
 (7a) Punjabi
 Original romanization:  Kyun enni parvah
