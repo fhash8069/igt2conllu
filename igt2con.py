@@ -49,6 +49,7 @@ def base_IGT_sep(rawLin):
             agg.append(IGT_p(t_sent_id," ".join(t_txt),t_txt_rom, t_txt_pairs,t_translation,))
 
         i+=7
+
     #print(agg)
     return agg
 
@@ -66,5 +67,5 @@ def rawclean(file):
 
 
 
-rawclean(BASE_DIR / "data/RawTextBaseTest/apdV1_IGT.txt")
+rawclean(BASE_DIR / "data/RawTextBaseTest/apdV2_IGT.txt")
 
