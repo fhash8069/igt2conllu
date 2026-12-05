@@ -1,0 +1,166 @@
+# sent_id = punjabi_001
+# text = (a) Original romanization:  Kol hi aen tu, taan vi lagge mainu door.
+# translit = kōl hī aē̃ tū̃ tā̃ vī lagg-ē mainū̃ dūr
+# translation = 'You are right near, [and] still it seems far to me.'
+1	kōl	kōl	_	_	_	_	_	_	Morphs=kōl|Gloss=near
+2	hī	hī	_	_	_	_	_	_	Morphs=hī|Gloss=EMPH
+3	aē̃	aē̃	_	_	_	_	_	_	Morphs=aē̃|Gloss=COP.NREM.2SG
+4	tū̃	tū̃	_	_	_	_	_	_	Morphs=tū̃|Gloss=2SG
+5	tā̃	tā̃	_	_	_	_	_	_	Morphs=tā̃|Gloss=then
+6	vī	vī	_	_	_	_	_	_	Morphs=vī|Gloss=also
+7	laggē	lagg	_	_	_	_	_	_	Morphs=lagg-ē|Gloss=seem-3SG
+8	mainū̃	mainū̃	_	_	_	_	_	_	Morphs=mainū̃|Gloss=1SG.DAT
+9	dūr	dūr	_	_	_	_	_	_	Morphs=dūr|Gloss=far
+
+# sent_id = punjabi_002
+# text = (a) Original romanization:  Sochan kyun main aidan, koi gall te zaroor.
+# translit = sōc-ā̃ kyõ mẽ eddā̃ kōī gall tē zarūr
+# translation = 'Why do I think like this? Surely there is something to it.'
+1	sōcā̃	sōc	_	_	_	_	_	_	Morphs=sōc-ā̃|Gloss=think-CNTG.1SG
+2	kyõ	kyõ	_	_	_	_	_	_	Morphs=kyõ|Gloss=why
+3	mẽ	mẽ	_	_	_	_	_	_	Morphs=mẽ|Gloss=1SG
+4	eddā̃	eddā̃	_	_	_	_	_	_	Morphs=eddā̃|Gloss=like.this
+5	kōī	kōī	_	_	_	_	_	_	Morphs=kōī|Gloss=INDF
+6	gall	gall	_	_	_	_	_	_	Morphs=gall|Gloss=thing
+7	tē	tē	_	_	_	_	_	_	Morphs=tē|Gloss=EMPH
+8	zarūr	zarūr	_	_	_	_	_	_	Morphs=zarūr|Gloss=surely
+
+# sent_id = punjabi_001
+# text = (a) Original romanization:  Kol hi aen tu, taan vi lagge mainu door.
+# translit = kōl hī aē̃ tū̃ tā̃ vī lagg-ē mainū̃ dūr
+# translation = 'You are right near, [and] still it seems far to me.'
+1	kōl	kōl	_	_	_	_	_	_	Morphs=kōl|Gloss=near
+2	hī	hī	_	_	_	_	_	_	Morphs=hī|Gloss=EMPH
+3	aē̃	aē̃	_	_	_	_	_	_	Morphs=aē̃|Gloss=COP.NREM.2SG
+4	tū̃	tū̃	_	_	_	_	_	_	Morphs=tū̃|Gloss=2SG
+5	tā̃	tā̃	_	_	_	_	_	_	Morphs=tā̃|Gloss=then
+6	vī	vī	_	_	_	_	_	_	Morphs=vī|Gloss=also
+7	laggē	lagg	_	_	_	_	_	_	Morphs=lagg-ē|Gloss=seem-3SG
+8	mainū̃	mainū̃	_	_	_	_	_	_	Morphs=mainū̃|Gloss=1SG.DAT
+9	dūr	dūr	_	_	_	_	_	_	Morphs=dūr|Gloss=far
+
+# sent_id = punjabi_002
+# text = (a) Original romanization:  Sochan kyun main aidan, koi gall te zaroor.
+# translit = sōc-ā̃ kyõ mẽ eddā̃ kōī gall tē zarūr
+# translation = 'Why do I think like this? Surely there is something to it.'
+1	sōcā̃	sōc	_	_	_	_	_	_	Morphs=sōc-ā̃|Gloss=think-CNTG.1SG
+2	kyõ	kyõ	_	_	_	_	_	_	Morphs=kyõ|Gloss=why
+3	mẽ	mẽ	_	_	_	_	_	_	Morphs=mẽ|Gloss=1SG
+4	eddā̃	eddā̃	_	_	_	_	_	_	Morphs=eddā̃|Gloss=like.this
+5	kōī	kōī	_	_	_	_	_	_	Morphs=kōī|Gloss=INDF
+6	gall	gall	_	_	_	_	_	_	Morphs=gall|Gloss=thing(F)
+7	tē	tē	_	_	_	_	_	_	Morphs=tē|Gloss=EMPH
+8	zarūr	zarūr	_	_	_	_	_	_	Morphs=zarūr|Gloss=surely
+
+# sent_id = punjabi_003
+# text = (a) Original romanization:  Zara puchh ke tu dass.
+# translit = zarā pucch-kē tū̃ dass
+# translation = 'Just ask first, then you tell (me).'
+1	zarā	zarā	_	_	_	_	_	_	Morphs=zarā|Gloss=just
+2	pucchkē	pucch	_	_	_	_	_	_	Morphs=pucch-kē|Gloss=ask-CVB
+3	tū̃	tū̃	_	_	_	_	_	_	Morphs=tū̃|Gloss=2SG
+4	dass	dass	_	_	_	_	_	_	Morphs=dass|Gloss=tell[IMP.2SG]
+
+# sent_id = punjabi_004
+# text = (a) Original romanization:  Ki nahi ki ae sach mere dil nu
+# translit = kī nahī̃ kī ē sac mērē dil nū̃
+# translation = 'Is it not that this is true to my heart?'
+1	kī	kī	_	_	_	_	_	_	Morphs=kī|Gloss=INT
+2	nahī̃	nahī̃	_	_	_	_	_	_	Morphs=nahī̃|Gloss=NEG
+3	kī	kī	_	_	_	_	_	_	Morphs=kī|Gloss=COMP
+4	ē	ē	_	_	_	_	_	_	Morphs=ē|Gloss=COP.NREM.3SG
+5	sac	sac	_	_	_	_	_	_	Morphs=sac|Gloss=truth
+6	mērē	mērē	_	_	_	_	_	_	Morphs=mērē|Gloss=1SG.GEN.M.OBL
+7	dil	dil	_	_	_	_	_	_	Morphs=dil|Gloss=heart(M)
+8	nū̃	nū̃	_	_	_	_	_	_	Morphs=nū̃|Gloss=DAT
+
+# sent_id = punjabi_005
+# text = (a) Original romanization:  Hey raataan nu dass mainu neend kyun na aave
+# translit = hē rāt-ā̃ nū̃ dass mainū̃ nīnd kyõ nā āv-ē
+# translation = 'Hey, tell the nights: why does sleep not come to me?'
+1	hē	hē	_	_	_	_	_	_	Morphs=hē|Gloss=INTJ
+2	rātā̃	rāt	_	_	_	_	_	_	Morphs=rāt-ā̃|Gloss=night(F)-OBL.PL
+3	nū̃	nū̃	_	_	_	_	_	_	Morphs=nū̃|Gloss=DAT
+4	dass	dass	_	_	_	_	_	_	Morphs=dass|Gloss=tell[IMP.2SG]
+5	mainū̃	mainū̃	_	_	_	_	_	_	Morphs=mainū̃|Gloss=1SG.DAT
+6	nīnd	nīnd	_	_	_	_	_	_	Morphs=nīnd|Gloss=sleep(F)
+7	kyõ	kyõ	_	_	_	_	_	_	Morphs=kyõ|Gloss=why
+8	nā	nā	_	_	_	_	_	_	Morphs=nā|Gloss=NEG
+9	āvē	āv	_	_	_	_	_	_	Morphs=āv-ē|Gloss=come-CNTG.3SG
+
+# sent_id = unknown
+# text = Kyun enni parvah
+# translit = kyõ enn-ī parwāh
+# translation = 'Why so much care?'
+1	kyõ	kyõ	_	_	_	_	_	_	Morphs=kyõ|Gloss=why
+2	ennī	enn	_	_	_	_	_	_	Morphs=enn-ī|Gloss=this.much-F
+3	parwāh	parwāh	_	_	_	_	_	_	Morphs=parwāh|Gloss=care(F)
+
+# sent_id = unknown
+# text = Na devi tu daga mere dil nu
+# translit = nā dēv-ī̃ tū̃ dagā mērē dil nū̃
+# translation = 'Don't you give deceit to my heart.' (= 'Don't deceive my heart.')
+1	nā	nā	_	_	_	_	_	_	Morphs=nā|Gloss=NEG
+2	dēvī̃	dēv	_	_	_	_	_	_	Morphs=dēv-ī̃|Gloss=give-IMP.AOR.2SG
+3	tū̃	tū̃	_	_	_	_	_	_	Morphs=tū̃|Gloss=2SG
+4	dagā	dagā	_	_	_	_	_	_	Morphs=dagā|Gloss=deceit(M)
+5	mērē	mērē	_	_	_	_	_	_	Morphs=mērē|Gloss=1SG.GEN.M.OBL
+6	dil	dil	_	_	_	_	_	_	Morphs=dil|Gloss=heart(M)
+7	nū̃	nū̃	_	_	_	_	_	_	Morphs=nū̃|Gloss=DAT
+
+# sent_id = punjabi_008
+# text = Ki kitta main gunaah
+# translit = kī kītt-ā mẽ gunāh
+# translation = 'What sin did I commit?'
+1	kī	kī	_	_	_	_	_	_	Morphs=kī|Gloss=INT
+2	kīttā	kītt	_	_	_	_	_	_	Morphs=kītt-ā|Gloss=do.PFV-M.SG
+3	mẽ	mẽ	_	_	_	_	_	_	Morphs=mẽ|Gloss=1SG
+4	gunāh	gunāh	_	_	_	_	_	_	Morphs=gunāh|Gloss=sin(M)
+
+# sent_id = punjabi_009
+# text = Zara haal te suna
+# translit = zarā hāl tē suṇā
+# translation = 'Just tell [me] how things are.'
+1	zarā	zarā	_	_	_	_	_	_	Morphs=zarā|Gloss=just
+2	hāl	hāl	_	_	_	_	_	_	Morphs=hāl|Gloss=condition(M)
+3	tē	tē	_	_	_	_	_	_	Morphs=tē|Gloss=EMPH
+4	suṇā	suṇā	_	_	_	_	_	_	Morphs=suṇā|Gloss=tell[IMP.2SG]
+
+# sent_id = punjabi_010
+# text = Mere bhatakde dil nu
+# translit = mērē bhaṭak-d-ē dil nū̃
+# translation = 'To my wandering heart.'
+1	mērē	mērē	_	_	_	_	_	_	Morphs=mērē|Gloss=1SG.GEN.M.SG.OBL
+2	bhaṭakdē	bhaṭak	_	_	_	_	_	_	Morphs=bhaṭak-d-ē|Gloss=wander-IPFV-M.SG.OBL
+3	dil	dil	_	_	_	_	_	_	Morphs=dil|Gloss=heart(M)
+4	nū̃	nū̃	_	_	_	_	_	_	Morphs=nū̃|Gloss=DAT
+
+# sent_id = punjabi_011
+# text = Kyun ditti si panaah
+# translit = kyõ ditt-ī sī panāh
+# translation = 'Why did [you] give refuge?'
+1	kyõ	kyõ	_	_	_	_	_	_	Morphs=kyõ|Gloss=why
+2	dittī	ditt	_	_	_	_	_	_	Morphs=ditt-ī|Gloss=give.PFV-F.SG
+3	sī	sī	_	_	_	_	_	_	Morphs=sī|Gloss=COP.REM
+4	panāh	panāh	_	_	_	_	_	_	Morphs=panāh|Gloss=refuge(F)
+
+# sent_id = punjabi_012
+# text = Kyun enni parvah
+# translit = kyõ enn-ī parwāh
+# translation = 'Why so much care?'
+1	kyõ	kyõ	_	_	_	_	_	_	Morphs=kyõ|Gloss=why
+2	ennī	enn	_	_	_	_	_	_	Morphs=enn-ī|Gloss=this.much-F
+3	parwāh	parwāh	_	_	_	_	_	_	Morphs=parwāh|Gloss=care(F)
+
+# sent_id = punjabi_013
+# text = Na devi tu daga mere dil nu
+# translit = nā dēv-ī̃ tū̃ dagā mērē dil nū̃
+# translation = 'Don't you give deceit to my heart.' (= 'Don't deceive my heart.')
+1	nā	nā	_	_	_	_	_	_	Morphs=nā|Gloss=NEG
+2	dēvī̃	dēv	_	_	_	_	_	_	Morphs=dēv-ī̃|Gloss=give-IMP.AOR.2SG
+3	tū̃	tū̃	_	_	_	_	_	_	Morphs=tū̃|Gloss=2SG
+4	dagā	dagā	_	_	_	_	_	_	Morphs=dagā|Gloss=deceit(M)
+5	mērē	mērē	_	_	_	_	_	_	Morphs=mērē|Gloss=1SG.GEN.M.SG.OBL
+6	dil	dil	_	_	_	_	_	_	Morphs=dil|Gloss=heart(M)
+7	nū̃	nū̃	_	_	_	_	_	_	Morphs=nū̃|Gloss=DAT
+

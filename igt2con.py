@@ -2,6 +2,8 @@
 
 
 import string as s
+import re
+import unicodedata
 from pathlib import Path
 
 punc = s.punctuation
@@ -23,6 +25,64 @@ class IGT_p:
         print("#tranlation: ", self.translation)
         print("# text pairs", self.Text_pairs)
         print(" ~~~~~~~~~~~~~~~~` \n")
+
+    def to_conllu(self):
+        """Return this sentence as a CoNLL-U string, or None if alignment fails."""
+        nfc = lambda x: unicodedata.normalize("NFC", x)
+
+        # --- comment lines ---
+        m = re.match(r"\((\d+)\)\s*(\w+)", self.sent_id)
+        sent_id = f"{m.group(2).lower()}_{int(m.group(1)):03d}" if m else "unknown"
+
+        # self.text is the original line, self.text_rom is the segmented line
+        text = re.sub(r"^Original romanization:\s*", "", self.text).strip()
+
+        lines = [
+            f"# sent_id = {sent_id}",
+            f"# text = {nfc(text)}",
+            f"# translit = {nfc(self.text_rom)}",
+            f"# translation = {nfc(self.translation.strip())}",
+        ]
+
+        # --- token rows ---
+        for n, (word, gloss) in enumerate(self.Text_pairs, start=1):
+            word, gloss = nfc(word), nfc(gloss)
+
+            # alignment check: same number of morphemes in word and gloss
+            if len(word.split("-")) != len(gloss.split("-")):
+                print(f"SKIPPED {sent_id}: word {n} '{word}' vs gloss '{gloss}'")
+                return None
+
+            # pull out gender marker like (M) / (F)
+            g = re.search(r"\((M|F)\)$", word)
+            feats = "_"
+            if g:
+                feats = "Gender=" + ("Masc" if g.group(1) == "M" else "Fem")
+                word = word[:g.start()]
+
+            morphs = word                       # keeps hyphens
+            form = word.replace("-", "")        # plain word
+            lemma = word.split("-")[0]          # naive baseline: first morpheme
+
+            misc = f"Morphs={morphs}|Gloss={gloss}"
+            row = [str(n), form, lemma, "_", "_", feats, "_", "_", "_", misc]
+            lines.append("\t".join(row))
+
+        return "\n".join(lines) + "\n\n"
+
+def write_conllu(sentences, out_path):
+    written = skipped = 0
+    with open(out_path, "w", encoding="utf-8", newline="\n") as f:
+        for sent in sentences:
+            block = sent.to_conllu()
+            if block is None:
+                skipped += 1
+            else:
+                f.write(block)
+                written += 1
+    print(f"{written} converted, {skipped} skipped -> {out_path}")
+
+
 
 
 def base_IGT_sep(rawLin):
@@ -64,6 +124,9 @@ def rawclean(file):
     for x in agg:
         x.dsp()
     #print(agg)
+    out = BASE_DIR / "output/dev.txt"
+    out.parent.mkdir(exist_ok=True)
+    write_conllu(agg, out)
 
 
 
